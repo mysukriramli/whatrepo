@@ -1,5 +1,5 @@
 # API Drift Preemption Wire
-> Last updated: 2026-12-20T12:37:04.769071+00:00 UTC | Continuous Contract Breakage Radar for AI Agents
+> Last updated: 2026-12-20T21:45:48.398357+00:00 UTC | Continuous Contract Breakage Radar for AI Agents
 > Tracks breaking changes in upstream OpenAPI specifications and SDK release staleness.
 
 ## Active API Drift Directives
